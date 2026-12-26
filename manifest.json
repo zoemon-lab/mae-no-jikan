@@ -1,0 +1,27 @@
+{
+  "name": "マエノジカン｜授業のはじめのスライド",
+  "short_name": "マエノジカン",
+  "description": "授業の終わりに「まとめ」と「宿題」を書いておくと、次の時間のはじめに「前の時間のまとめ→宿題の確認→ふりかえり問題→今日のめあて→流れ」が自動でスライドになります。クラスごとに続いていくので、前時の内容を探す手間がなくなります。黒板風・白の",
+  "id": "/mae-no-jikan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#475569",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
